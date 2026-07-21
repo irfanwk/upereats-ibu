@@ -8,7 +8,7 @@ import (
 	_ "github.com/lib/pq"
 )
 
-func main() {
+func listUsers() {
 	connStr := "host=localhost port=5432 user=postgres password=admin dbname=sim_konsumsi_db sslmode=disable"
 	db, err := sql.Open("postgres", connStr)
 	if err != nil {
